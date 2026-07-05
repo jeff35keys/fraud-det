@@ -1,0 +1,39 @@
+{
+  "total_transactions": 6362620,
+  "legit_count": 6354407,
+  "fraud_count": 8213,
+  "by_type": [
+    {
+      "type": "CASH_IN",
+      "total": 1399284,
+      "fraud": 0,
+      "legit": 1399284
+    },
+    {
+      "type": "CASH_OUT",
+      "total": 2237500,
+      "fraud": 4116,
+      "legit": 2233384
+    },
+    {
+      "type": "DEBIT",
+      "total": 41432,
+      "fraud": 0,
+      "legit": 41432
+    },
+    {
+      "type": "PAYMENT",
+      "total": 2151495,
+      "fraud": 0,
+      "legit": 2151495
+    },
+    {
+      "type": "TRANSFER",
+      "total": 532909,
+      "fraud": 4097,
+      "legit": 528812
+    }
+  ],
+  "avg_amount_legit": 178197.04172740743,
+  "avg_amount_fraud": 1467967.2991403872
+}

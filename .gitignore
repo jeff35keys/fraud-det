@@ -1,0 +1,12 @@
+.venv/
+vendor/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large training data is not needed to run the deployed app.
+paysim.csv
+
+# Local shortcuts and OS files
+*.lnk
+.DS_Store
